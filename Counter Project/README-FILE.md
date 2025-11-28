@@ -72,7 +72,7 @@ Counter/
 ### 1️⃣ Clone the project
 
 ; ```bash
-; git clone https://github.com/your-username/react-counter-app.git
+; git clone [https://github.com/your-username/react-counter-app.git](https://github.com/Raid-Maniyar/Counter-Project)
 ````
 
 ### 2️⃣ Navigate to project folder
@@ -110,3 +110,4 @@ npm run dev
 This project is **open-source** and free to use.
 
 ---
+
