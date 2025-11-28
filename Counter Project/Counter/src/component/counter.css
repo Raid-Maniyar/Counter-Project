@@ -1,0 +1,92 @@
+/* Background */
+body {
+  background: linear-gradient(135deg, #021c0d, #0a6b43);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Container */
+.counter-container {
+  text-align: center;
+  margin-top: 80px;
+  background: white;
+  padding: 40px;
+  width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Title */
+.title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+  border-bottom: #333 2px solid;
+  font-weight: bold;
+}
+
+/* Counter Number */
+.count-display {
+  font-size: 60px;
+  font-weight: bold;
+  color: #979316;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 22px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: white;
+  font-weight: bold;
+}
+
+.increment {
+  background: #28a745;
+}
+
+.increment:hover {
+  background: #1f7e33;
+}
+
+.decrement {
+  background: #dc3545;
+}
+
+.decrement:hover {
+  background: #b52a36;
+}
+
+.reset {
+  background: #6c757d;
+}
+
+.reset:hover {
+  background: #555b61;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
